@@ -12,7 +12,7 @@ A command-line tool for working with Xcode String Catalogs (`.xcstrings`) across
 Build from source and install to `/usr/local/bin`:
 
 ```bash
-git clone https://github.com/fespinoza/xcstrings-utils.git
+git clone https://github.com/sats-group/xcstrings-utils.git
 cd xcstrings-utils
 make install
 ```
